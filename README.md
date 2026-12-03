@@ -198,6 +198,7 @@ A list of core team members responsible for the code and documentation in this r
 ```
 
 *Documentation Index*
+- [Classification Rules](./docs/CLASSIFICATION_RULES.md) - Status rules and thresholds
 - [CONTRIBUTING.md](./CONTRIBUTING.md) - Guidelines for contributing to the project
 - [COMMUNITY.md](./COMMUNITY.md) & [CODEOWNERS.md](./.github/CODEOWNERS.md) - Core team information and guidelines for community participation
 - [GOVERNANCE.md](./GOVERNANCE.md) - Project governance information

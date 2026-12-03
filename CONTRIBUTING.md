@@ -57,8 +57,23 @@ We follow the [GitHub Flow Workflow](https://guides.github.com/introduction/flow
 
 ### Testing Conventions
 
-<!-- TODO: Write tests -->
-TBD
+Run the test suite from the repository root with Python 3.11 or newer:
+
+```bash
+python -m pip install -r requirements.txt
+python -m pytest
+```
+
+The tests cover Active, Stable, Dormant Upstream, Dormant, and Archived
+classifications, including activity thresholds, reporting periods, criticality
+settings, and classification precedence. Integration tests exercise fork
+analysis and JSON-to-Markdown report generation, including bot filtering.
+GitHub responses are mocked and reports are written to temporary directories;
+no GitHub token or network access is needed to run the tests.
+
+The Tests workflow runs the suite on pushes and pull requests using Python 3.11,
+matching the action's Python version. When changing classification rules, add
+cases under `tests/` for the affected status and its boundary conditions.
 
 ### Coding Style and Linters
 
